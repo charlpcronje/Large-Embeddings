@@ -1,0 +1,15 @@
+{
+  "app_name": "Sample Project",
+  "version": "1.0.0",
+  "author": "Large Embeddings Team",
+  "settings": {
+    "debug": false,
+    "log_level": "info",
+    "max_connections": 100
+  },
+  "features": {
+    "authentication": true,
+    "caching": true,
+    "rate_limiting": true
+  }
+}
